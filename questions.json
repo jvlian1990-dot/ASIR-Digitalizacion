@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "Digitalizacion_001",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa actualmente la Inteligencia Artificial según los apuntes?",
+    "options": [
+      "Una tecnología experimental sin aplicación real",
+      "El sistema operativo de la economía global",
+      "Un sistema exclusivo del sector académico",
+      "Una alternativa temporal al Big Data"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_002",
+    "topic": "Digitalizacion",
+    "question": "¿Cuál es uno de los principales objetivos de integrar IA en sectores productivos?",
+    "options": [
+      "Reducir únicamente el número de empleados",
+      "Optimizar operaciones y mejorar la toma de decisiones",
+      "Eliminar completamente el uso de datos",
+      "Sustituir toda infraestructura física"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_003",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa AIoT?",
+    "options": [
+      "Automated Internet of Technology",
+      "Artificial Intelligence over Technology",
+      "Integración de IA con Internet de las Cosas",
+      "Aplicación industrial orientada al transporte"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_004",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite el mantenimiento predictivo con IA?",
+    "options": [
+      "Esperar a que ocurra un fallo para actuar",
+      "Predecir averías antes de que ocurran",
+      "Eliminar sensores industriales",
+      "Reducir el almacenamiento cloud"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_005",
+    "topic": "Digitalizacion",
+    "question": "¿Qué diferencia principal existe entre automatización tradicional e IA?",
+    "options": [
+      "La automatización tradicional aprende y la IA no",
+      "La IA permite decisiones adaptativas",
+      "No existe diferencia práctica",
+      "La IA solo sirve para robots físicos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_006",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tecnología combina RPA con IA?",
+    "options": [
+      "Cloud Computing",
+      "Automatización Cognitiva",
+      "Blockchain",
+      "Edge Storage"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_007",
+    "topic": "Digitalizacion",
+    "question": "¿Qué puede procesar la IA que la automatización clásica no gestiona bien?",
+    "options": [
+      "Solo datos estructurados",
+      "Datos no estructurados como PDFs o correos",
+      "Solo números enteros",
+      "Únicamente sensores IoT"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_008",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja aporta la IA en eficiencia energética?",
+    "options": [
+      "Aumentar el consumo para mejorar velocidad",
+      "Ajustar consumo energético en tiempo real",
+      "Eliminar centros de datos",
+      "Sustituir sensores"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_009",
+    "topic": "Digitalizacion",
+    "question": "¿Qué analogía se usa para explicar IA y Big Data?",
+    "options": [
+      "Servidor y cliente",
+      "Motor y combustible",
+      "Router y switch",
+      "RAM y SSD"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_010",
+    "topic": "Digitalizacion",
+    "question": "¿Qué necesita la IA para aprender correctamente?",
+    "options": [
+      "Interfaces gráficas",
+      "Grandes volúmenes de datos",
+      "Solo bases SQL",
+      "Únicamente sensores físicos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_011",
+    "topic": "Digitalizacion",
+    "question": "¿Qué necesita el Big Data para aportar valor real?",
+    "options": [
+      "Unidades SSD",
+      "Inteligencia Artificial para procesarlo",
+      "Redes sociales",
+      "Sistemas sin automatización"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_012",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es un Data Lake?",
+    "options": [
+      "Base de datos relacional pequeña",
+      "Repositorio centralizado de datos en bruto",
+      "Sistema operativo cloud",
+      "Firewall empresarial"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_013",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite la fase de captación en Big Data?",
+    "options": [
+      "Eliminar información",
+      "Recolectar datos desde múltiples fuentes",
+      "Reducir tamaño del disco",
+      "Configurar servidores"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_014",
+    "topic": "Digitalizacion",
+    "question": "¿Qué beneficio empresarial aporta IA + Big Data?",
+    "options": [
+      "Incrementar errores humanos",
+      "Reducir costes operativos y aumentar ingresos",
+      "Eliminar inversión tecnológica",
+      "Reducir decisiones estratégicas"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_015",
+    "topic": "Digitalizacion",
+    "question": "¿En qué sector destaca la detección de fraude mediante IA?",
+    "options": [
+      "Agricultura",
+      "Finanzas y seguros",
+      "Educación primaria",
+      "Construcción artesanal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_016",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite la visión artificial en industria?",
+    "options": [
+      "Configurar redes WiFi",
+      "Detectar defectos de calidad automáticamente",
+      "Reducir memoria RAM",
+      "Eliminar sensores"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_017",
+    "topic": "Digitalizacion",
+    "question": "¿Qué aplicación tiene la IA en salud?",
+    "options": [
+      "Solo gestión de nóminas",
+      "Diagnóstico por imagen",
+      "Exclusivamente impresión 3D",
+      "Gestión de routers"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_018",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora la IA en logística?",
+    "options": [
+      "Reduce uso de inventario digital",
+      "Optimiza rutas y almacenes",
+      "Elimina transporte",
+      "Sustituye GPS"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_019",
+    "topic": "Digitalizacion",
+    "question": "¿Qué usan los e-commerce para aumentar ventas con IA?",
+    "options": [
+      "Motores de recomendación",
+      "Solo publicidad impresa",
+      "Redes LAN",
+      "Consolas locales"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_020",
+    "topic": "Digitalizacion",
+    "question": "¿Qué lenguaje es el más usado en IA según los apuntes?",
+    "options": [
+      "Java",
+      "C",
+      "Python",
+      "PHP"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_021",
+    "topic": "Digitalizacion",
+    "question": "¿Qué lenguaje destaca en análisis estadístico?",
+    "options": [
+      "R",
+      "C++",
+      "Python",
+      "Go"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_022",
+    "topic": "Digitalizacion",
+    "question": "¿Qué lenguaje destaca en IA por alto rendimiento?",
+    "options": [
+      "HTML",
+      "C++",
+      "CSS",
+      "SQL"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_023",
+    "topic": "Digitalizacion",
+    "question": "¿Qué lenguaje es habitual en entornos empresariales Big Data?",
+    "options": [
+      "Pascal",
+      "Java",
+      "Assembly",
+      "Perl"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_024",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es un dato?",
+    "options": [
+      "Información contextualizada",
+      "Representación simbólica sin contexto",
+      "Informe final",
+      "Panel BI"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_025",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es información?",
+    "options": [
+      "Dato procesado con significado",
+      "Dato sin utilidad",
+      "Dato duplicado",
+      "Dato sin contexto"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_026",
+    "topic": "Digitalizacion",
+    "question": "¿Cuál es la primera fase del ciclo de vida del dato?",
+    "options": [
+      "Análisis",
+      "Captura y generación",
+      "Archivo",
+      "Eliminación"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_027",
+    "topic": "Digitalizacion",
+    "question": "¿Dónde puede almacenarse un dato empresarial?",
+    "options": [
+      "Cloud",
+      "On-premise",
+      "Bases de datos",
+      "Todas las anteriores"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_028",
+    "topic": "Digitalizacion",
+    "question": "¿Qué se hace en procesamiento y limpieza?",
+    "options": [
+      "Eliminar el análisis",
+      "Corregir errores y transformar datos",
+      "Borrar usuarios",
+      "Reducir conectividad"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_029",
+    "topic": "Digitalizacion",
+    "question": "¿Cuándo se convierte el dato en información?",
+    "options": [
+      "Durante análisis y explotación",
+      "Durante eliminación",
+      "Durante captura",
+      "Durante almacenamiento"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_030",
+    "topic": "Digitalizacion",
+    "question": "¿Por qué se archivan datos?",
+    "options": [
+      "Para auditorías o obligaciones legales",
+      "Para borrarlos inmediatamente",
+      "Para evitar backups",
+      "Para reducir valor"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_031",
+    "topic": "Digitalizacion",
+    "question": "¿Por qué deben eliminarse algunos datos?",
+    "options": [
+      "Por cumplimiento normativo o ahorro de espacio",
+      "Para aumentar redundancia",
+      "Para mejorar WiFi",
+      "Para crear usuarios"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_032",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa que el ciclo del dato sea circular?",
+    "options": [
+      "Que no finaliza nunca físicamente",
+      "Que el análisis influye en nuevas capturas",
+      "Que no existe archivo",
+      "Que no se eliminan datos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_033",
+    "topic": "Digitalizacion",
+    "question": "¿Qué V del Big Data representa cantidad?",
+    "options": [
+      "Valor",
+      "Volumen",
+      "Velocidad",
+      "Variedad"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_034",
+    "topic": "Digitalizacion",
+    "question": "¿Qué V representa rapidez de procesamiento?",
+    "options": [
+      "Velocidad",
+      "Volumen",
+      "Valor",
+      "Veracidad"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_035",
+    "topic": "Digitalizacion",
+    "question": "¿Qué V representa diversidad de formatos?",
+    "options": [
+      "Valor",
+      "Variedad",
+      "Veracidad",
+      "Velocidad"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_036",
+    "topic": "Digitalizacion",
+    "question": "¿Qué V hace referencia a fiabilidad?",
+    "options": [
+      "Veracidad",
+      "Volumen",
+      "Variedad",
+      "Valor"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_037",
+    "topic": "Digitalizacion",
+    "question": "¿Qué V es la más importante para negocio?",
+    "options": [
+      "Valor",
+      "Velocidad",
+      "Volumen",
+      "Variedad"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_038",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tipo de dato es un JSON?",
+    "options": [
+      "No estructurado",
+      "Semiestructurado",
+      "Estructurado",
+      "Analógico"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_039",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es transformación digital?",
+    "options": [
+      "Solo digitalizar papel",
+      "Cambio cultural, organizativo y operativo apoyado en tecnología",
+      "Comprar ordenadores nuevos",
+      "Instalar antivirus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_040",
+    "topic": "Digitalizacion",
+    "question": "¿Qué riesgo tiene no digitalizarse?",
+    "options": [
+      "Mayor consumo de café",
+      "Quedar obsoleto frente a competidores",
+      "Reducir clientes automáticamente",
+      "Eliminar redes"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_041",
+    "topic": "Digitalizacion",
+    "question": "¿Qué deben ser los objetivos estratégicos?",
+    "options": [
+      "SMART",
+      "RAW",
+      "FAST",
+      "ROOT"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_042",
+    "topic": "Digitalizacion",
+    "question": "¿Qué pertenece al back office?",
+    "options": [
+      "RRHH y facturación",
+      "Producción industrial",
+      "Atención al cliente",
+      "Logística externa"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_043",
+    "topic": "Digitalizacion",
+    "question": "¿Qué pertenece al front office?",
+    "options": [
+      "Marketing y ventas",
+      "Contabilidad",
+      "Base de datos interna",
+      "Fabricación"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_044",
+    "topic": "Digitalizacion",
+    "question": "¿Qué problema representan los silos de información?",
+    "options": [
+      "Falta de integración entre departamentos",
+      "Exceso de ventilación",
+      "Mejora de seguridad",
+      "Mayor rendimiento"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_045",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa integración vertical?",
+    "options": [
+      "Conectar planta con sistemas directivos",
+      "Conectar con clientes",
+      "Crear apps móviles",
+      "Instalar fibra"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_046",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa integración horizontal?",
+    "options": [
+      "Conectar con proveedores y clientes",
+      "Crear usuarios internos",
+      "Configurar VPN",
+      "Eliminar datos duplicados"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_047",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tecnología mejora trazabilidad logística?",
+    "options": [
+      "Blockchain y RFID",
+      "Word y Excel",
+      "DNS y DHCP",
+      "SMTP y POP3"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_048",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora Chatbots y CRM?",
+    "options": [
+      "Atención al cliente",
+      "Producción industrial",
+      "Seguridad física",
+      "Cableado"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_049",
+    "topic": "Digitalizacion",
+    "question": "¿Qué riesgo implica confidencialidad?",
+    "options": [
+      "Fuga de datos",
+      "Caída de servidor",
+      "Cambios no autorizados",
+      "Consumo energético"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_050",
+    "topic": "Digitalizacion",
+    "question": "¿Por qué fallan muchos proyectos de transformación digital?",
+    "options": [
+      "Por las personas y gestión del cambio",
+      "Por exceso de electricidad",
+      "Por falta de ratones",
+      "Por usar demasiados PDFs"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_051",
+    "topic": "Digitalizacion",
+    "question": "¿Qué riesgo de seguridad se produce si un servidor deja de funcionar y no se puede facturar?",
+    "options": [
+      "Riesgo de confidencialidad",
+      "Riesgo de disponibilidad",
+      "Riesgo de integridad",
+      "Riesgo operativo"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_052",
+    "topic": "Digitalizacion",
+    "question": "¿Qué riesgo implica la modificación malintencionada de datos empresariales?",
+    "options": [
+      "Disponibilidad",
+      "Integridad",
+      "Velocidad",
+      "Accesibilidad"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_053",
+    "topic": "Digitalizacion",
+    "question": "¿Qué debe evaluar el análisis de idoneidad en una transformación digital?",
+    "options": [
+      "Las capacidades del personal",
+      "Solo el hardware instalado",
+      "La temperatura del CPD",
+      "El consumo eléctrico"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_054",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es el PTD?",
+    "options": [
+      "Plan de Transformación Digital",
+      "Programa Técnico de Datos",
+      "Proceso de Transferencia Digital",
+      "Panel Tecnológico Digital"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_055",
+    "topic": "Digitalizacion",
+    "question": "¿Qué documento refleja la situación actual de la empresa en un PTD?",
+    "options": [
+      "As-Is",
+      "To-Be",
+      "ROI",
+      "SMART"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_056",
+    "topic": "Digitalizacion",
+    "question": "¿Qué documento representa la propuesta futura en el PTD?",
+    "options": [
+      "As-Is",
+      "To-Be",
+      "KPI",
+      "Gantt"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_057",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mide el ROI?",
+    "options": [
+      "Retorno de inversión",
+      "Red operativa interna",
+      "Riesgo organizativo industrial",
+      "Ratio operacional integrado"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_058",
+    "topic": "Digitalizacion",
+    "question": "¿Qué herramienta representa el cronograma de implementación?",
+    "options": [
+      "Diagrama de Gantt",
+      "Mapa ER",
+      "Data Lake",
+      "JSON"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_059",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tecnología habilitadora se asocia al mantenimiento predictivo avanzado?",
+    "options": [
+      "Gemelos digitales",
+      "FTP",
+      "Excel",
+      "DNS"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_060",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permiten los gemelos digitales?",
+    "options": [
+      "Simular fallos sin riesgo real",
+      "Duplicar usuarios",
+      "Crear copias físicas",
+      "Aumentar ancho de banda"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_061",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora IoT en producción?",
+    "options": [
+      "Captación de datos y automatización",
+      "Solo diseño gráfico",
+      "Gestión de nóminas",
+      "Correo electrónico"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_062",
+    "topic": "Digitalizacion",
+    "question": "¿Qué hace un chatbot en transformación digital?",
+    "options": [
+      "Atención automatizada al cliente",
+      "Control térmico industrial",
+      "Copia de seguridad",
+      "Configuración de red"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_063",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa Edge Computing en el contexto de IA?",
+    "options": [
+      "Procesamiento cerca del origen de los datos",
+      "Procesamiento solo en cloud pública",
+      "Uso exclusivo de servidores centrales",
+      "Sistema de copias offline"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_064",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja tiene Edge Computing?",
+    "options": [
+      "Procesamiento en tiempo real con menor latencia",
+      "Mayor dependencia de Internet",
+      "Eliminación de sensores",
+      "Menor automatización"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_065",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ejemplo corresponde a datos no estructurados?",
+    "options": [
+      "Vídeos y audios",
+      "Tablas SQL",
+      "Hojas Excel ordenadas",
+      "Campos numéricos simples"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_066",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ejemplo corresponde a datos estructurados?",
+    "options": [
+      "Bases de datos relacionales",
+      "Vídeos de seguridad",
+      "Archivos PDF",
+      "Imágenes"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_067",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ejemplo corresponde a datos semiestructurados?",
+    "options": [
+      "JSON y XML",
+      "Vídeo MP4",
+      "Fotografía JPG",
+      "Documento escaneado"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_068",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ocurre si los datos tienen errores?",
+    "options": [
+      "Se obtienen conclusiones incorrectas",
+      "La IA mejora automáticamente",
+      "Se incrementa el valor del dato",
+      "Mejora la veracidad"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_069",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa personalización de oferta?",
+    "options": [
+      "Adaptar productos/servicios según datos del cliente",
+      "Reducir productos disponibles",
+      "Eliminar inventario",
+      "Aumentar consumo eléctrico"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_070",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite el pricing dinámico?",
+    "options": [
+      "Cambiar precios según demanda y mercado",
+      "Mantener precios fijos siempre",
+      "Eliminar ventas online",
+      "Reducir logística"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_071",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa cobot?",
+    "options": [
+      "Robot colaborativo",
+      "Servidor cloud",
+      "Bot comercial",
+      "Sensor industrial"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_072",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja aporta visión artificial?",
+    "options": [
+      "Control de calidad automatizado",
+      "Mayor uso de papel",
+      "Reducción de automatización",
+      "Gestión contable"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_073",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es medicina personalizada basada en IA?",
+    "options": [
+      "Tratamientos adaptados al paciente",
+      "Uso exclusivo de robots",
+      "Digitalización de recetas",
+      "Automatización administrativa"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_074",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite la predicción de demanda?",
+    "options": [
+      "Optimizar inventario",
+      "Eliminar clientes",
+      "Reducir análisis",
+      "Desactivar ventas"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_075",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa que la rentabilidad no es inmediata?",
+    "options": [
+      "Requiere inversión inicial y aprendizaje",
+      "Nunca genera beneficios",
+      "Solo funciona en grandes empresas",
+      "No necesita datos"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_076",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa la IA generativa?",
+    "options": [
+      "IA capaz de crear contenido nuevo",
+      "Base de datos tradicional",
+      "Sistema de backup",
+      "Red de sensores"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_077",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora la IA generativa según apuntes?",
+    "options": [
+      "Programación, diseño y tareas administrativas",
+      "Solo mantenimiento físico",
+      "Cableado estructurado",
+      "Discos RAID"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_078",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es IoT?",
+    "options": [
+      "Internet de las Cosas",
+      "Integración operativa tecnológica",
+      "Infraestructura orientada técnica",
+      "Interfaz óptica terminal"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_079",
+    "topic": "Digitalizacion",
+    "question": "¿Qué capturan los sensores IoT?",
+    "options": [
+      "Datos del entorno o máquinas",
+      "Usuarios del dominio",
+      "Solo correos electrónicos",
+      "Documentación legal"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_080",
+    "topic": "Digitalizacion",
+    "question": "¿Qué puede registrar una entrada manual en el ciclo del dato?",
+    "options": [
+      "Una incidencia desde tablet",
+      "Solo logs automáticos",
+      "Firmware",
+      "IPs dinámicas"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_081",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa cloud?",
+    "options": [
+      "Infraestructura de almacenamiento/procesamiento remoto",
+      "Disco local",
+      "Cable físico",
+      "Sistema sin red"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_082",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa on-premise?",
+    "options": [
+      "Infraestructura local de la empresa",
+      "Cloud pública",
+      "Servidor compartido externo",
+      "Dispositivo móvil"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_083",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite Business Intelligence?",
+    "options": [
+      "Analizar información para decisiones",
+      "Solo crear redes",
+      "Instalar sistemas",
+      "Programar sensores"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_084",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa BI?",
+    "options": [
+      "Business Intelligence",
+      "Binary Integration",
+      "Business Internet",
+      "Basic Infrastructure"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_085",
+    "topic": "Digitalizacion",
+    "question": "¿Qué normativa se menciona para eliminación de datos?",
+    "options": [
+      "RGPD",
+      "TCP/IP",
+      "ISO 9660",
+      "HTTP"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_086",
+    "topic": "Digitalizacion",
+    "question": "¿Qué protege la ciberseguridad en el ciclo del dato?",
+    "options": [
+      "Cada fase del tratamiento de datos",
+      "Solo contraseñas",
+      "Solo redes WiFi",
+      "Solo correo"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_087",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa 'dato es el nuevo petróleo'?",
+    "options": [
+      "El dato es un activo estratégico",
+      "Debe quemarse",
+      "Solo vale en industria",
+      "No necesita análisis"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_088",
+    "topic": "Digitalizacion",
+    "question": "¿Qué se necesita para usar realidad aumentada en almacén?",
+    "options": [
+      "Infraestructura de comunicaciones adecuada",
+      "Solo tablets",
+      "Solo electricidad",
+      "Impresoras"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_089",
+    "topic": "Digitalizacion",
+    "question": "¿Qué conectividad se menciona como soporte digital?",
+    "options": [
+      "WiFi 6, 5G y fibra",
+      "Solo Bluetooth",
+      "Puerto serie",
+      "USB"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_090",
+    "topic": "Digitalizacion",
+    "question": "¿Qué debe hacer la dirección en transformación digital?",
+    "options": [
+      "Liderar con ejemplo",
+      "Delegar totalmente",
+      "Evitar herramientas",
+      "Eliminar formación"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_091",
+    "topic": "Digitalizacion",
+    "question": "¿Qué son soft skills?",
+    "options": [
+      "Competencias blandas/personales",
+      "Hardware ligero",
+      "Drivers",
+      "Redes internas"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_092",
+    "topic": "Digitalizacion",
+    "question": "¿Qué son hard skills?",
+    "options": [
+      "Competencias técnicas",
+      "Componentes físicos",
+      "Sistemas cloud",
+      "Bases legales"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_093",
+    "topic": "Digitalizacion",
+    "question": "¿Qué problema genera resistencia al cambio?",
+    "options": [
+      "Fracaso del proyecto",
+      "Mayor rendimiento",
+      "Mejor integración",
+      "Más automatización"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_094",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora RFID?",
+    "options": [
+      "Trazabilidad",
+      "CPU",
+      "RAM",
+      "Diseño web"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_095",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa confidencialidad?",
+    "options": [
+      "Acceso restringido a información",
+      "Disponibilidad del servidor",
+      "Velocidad de red",
+      "Capacidad de CPU"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_096",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa disponibilidad?",
+    "options": [
+      "Acceso operativo cuando se necesita",
+      "Protección legal",
+      "Formato de archivo",
+      "Integridad visual"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_097",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa integridad?",
+    "options": [
+      "Datos correctos y no alterados",
+      "Alta velocidad",
+      "Acceso remoto",
+      "Duplicación"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_098",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sector usa credit scoring con IA?",
+    "options": [
+      "Financiero",
+      "Agrícola",
+      "Educativo",
+      "Textil artesanal"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_099",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite un asesor robótico?",
+    "options": [
+      "Gestión automatizada de inversiones",
+      "Mantenimiento industrial",
+      "Redes LAN",
+      "Auditorías legales"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_100",
+    "topic": "Digitalizacion",
+    "question": "¿Qué objetivo tiene la digitalización empresarial?",
+    "options": [
+      "Aportar más valor con tecnología",
+      "Comprar hardware sin estrategia",
+      "Reducir toda automatización",
+      "Eliminar información"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_101",
+    "topic": "Digitalizacion",
+    "question": "¿Qué son las Tecnologías Habilitadoras Digitales?",
+    "options": [
+      "Programas antiguos usados solo para contabilidad",
+      "Equipos físicos sin conexión a Internet",
+      "Innovaciones digitales que permiten optimizar procesos y crear nuevas capacidades",
+      "Normas legales para eliminar datos"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_102",
+    "topic": "Digitalizacion",
+    "question": "¿Cuál de las siguientes es una Tecnología Habilitadora Digital?",
+    "options": [
+      "Inteligencia Artificial",
+      "Papel autocopiativo",
+      "Máquina de escribir",
+      "Archivo físico tradicional"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_103",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite el Machine Learning?",
+    "options": [
+      "Eliminar todos los datos",
+      "Mejorar el rendimiento de sistemas a partir del análisis de datos",
+      "Sustituir Internet por redes analógicas",
+      "Evitar el uso de algoritmos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_104",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tecnología transforma grandes volúmenes de datos en conocimiento útil?",
+    "options": [
+      "Impresión manual",
+      "Archivo físico",
+      "Telefonía analógica",
+      "Big Data y analítica avanzada"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_105",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ofrece principalmente el Cloud Computing?",
+    "options": [
+      "Servicios informáticos bajo demanda a través de Internet",
+      "Solo almacenamiento en disquetes",
+      "Procesamiento sin conexión a red",
+      "Exclusivamente ordenadores locales"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_106",
+    "topic": "Digitalizacion",
+    "question": "¿Qué caracteriza al Internet de las Cosas?",
+    "options": [
+      "La eliminación de sensores",
+      "La interconexión de objetos físicos capaces de recopilar e intercambiar datos",
+      "El uso exclusivo de papel",
+      "La desconexión total de máquinas industriales"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_107",
+    "topic": "Digitalizacion",
+    "question": "¿Qué objetivo tiene la ciberseguridad en la economía digital?",
+    "options": [
+      "Aumentar errores de acceso",
+      "Eliminar la disponibilidad",
+      "Proteger sistemas, redes y datos frente a ataques digitales",
+      "Sustituir la trazabilidad"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_108",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tecnología permite crear prototipos rápidos y económicos?",
+    "options": [
+      "CRM",
+      "ERP",
+      "Firewall",
+      "Fabricación aditiva"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_109",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permiten la realidad virtual y aumentada en el diseño de productos?",
+    "options": [
+      "Simular modelos y usos antes de la producción real",
+      "Borrar datos históricos",
+      "Sustituir todos los sensores IoT",
+      "Eliminar la formación"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_110",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es un gemelo digital?",
+    "options": [
+      "Un usuario duplicado en un sistema",
+      "Una réplica virtual de un producto, activo o sistema",
+      "Una copia física exacta de una máquina",
+      "Un tipo de antivirus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_111",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite IoT junto con Big Data en fabricación?",
+    "options": [
+      "Eliminar la monitorización",
+      "Reducir la calidad",
+      "Recopilar datos en tiempo real para optimizar procesos",
+      "Evitar el mantenimiento predictivo"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_112",
+    "topic": "Digitalizacion",
+    "question": "¿Qué son los cobots?",
+    "options": [
+      "Bases de datos distribuidas",
+      "Sensores de temperatura",
+      "Contratos inteligentes",
+      "Robots colaborativos que trabajan junto a personas"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_113",
+    "topic": "Digitalizacion",
+    "question": "¿Qué cambio de modelo permite la digitalización mediante IoT y analítica?",
+    "options": [
+      "Pasar de vender productos a ofrecer servicios basados en datos",
+      "Eliminar la relación con clientes",
+      "Volver a procesos manuales",
+      "Sustituir ERP por papel"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_114",
+    "topic": "Digitalizacion",
+    "question": "¿Qué aporta Blockchain en productos y servicios?",
+    "options": [
+      "Menor trazabilidad",
+      "Un registro inmutable que aumenta confianza y trazabilidad",
+      "Más dependencia del papel",
+      "Eliminación de datos de cliente"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_115",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa personalización masiva?",
+    "options": [
+      "Fabricar siempre productos idénticos",
+      "Eliminar necesidades individuales",
+      "Adaptar productos o servicios a necesidades individuales casi en tiempo real",
+      "Reducir opciones de cliente"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_116",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tecnología ayuda a reducir consumo energético mediante sensores y análisis?",
+    "options": [
+      "Máquina de escribir",
+      "Fax",
+      "Archivo físico",
+      "IoT y Big Data"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_117",
+    "topic": "Digitalizacion",
+    "question": "¿Cómo ayuda la IA a la logística sostenible?",
+    "options": [
+      "Optimiza rutas y reduce consumo de combustible",
+      "Aumenta recorridos innecesarios",
+      "Elimina el análisis de datos",
+      "Impide ajustar la producción"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_118",
+    "topic": "Digitalizacion",
+    "question": "¿Qué facilita Blockchain en economía circular?",
+    "options": [
+      "La pérdida de origen del producto",
+      "La trazabilidad del ciclo de vida del producto",
+      "La eliminación de auditorías",
+      "El aumento de residuos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_119",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja sostenible aporta la impresión 3D?",
+    "options": [
+      "Aumentar inventarios sin necesidad",
+      "Generar más residuos",
+      "Producción bajo demanda y reducción de material desperdiciado",
+      "Impedir la fabricación localizada"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_120",
+    "topic": "Digitalizacion",
+    "question": "¿Qué modelo consiste en vender el uso o función de un producto en lugar de su propiedad?",
+    "options": [
+      "Data Lake",
+      "Back Office",
+      "Edge Computing",
+      "Producto como Servicio"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_121",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mercado está impulsado principalmente por IoT y 5G?",
+    "options": [
+      "Ciudades inteligentes y hogares conectados",
+      "Archivos en papel",
+      "Mecanografía tradicional",
+      "Contabilidad manual"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_122",
+    "topic": "Digitalizacion",
+    "question": "¿Qué tecnología impulsa las finanzas descentralizadas?",
+    "options": [
+      "Impresión 3D",
+      "Blockchain y contratos inteligentes",
+      "Realidad virtual",
+      "Sensores térmicos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_123",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mercado se relaciona con RA y RV?",
+    "options": [
+      "Solo nóminas",
+      "Solo mantenimiento correctivo",
+      "Entretenimiento y formación inmersiva",
+      "Archivo documental físico"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_124",
+    "topic": "Digitalizacion",
+    "question": "¿Qué modelos de negocio facilita la nube?",
+    "options": [
+      "Modelos sin conectividad",
+      "Procesos solo manuales",
+      "Producción analógica",
+      "X-as-a-Service como IaaS, PaaS o SaaS"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_125",
+    "topic": "Digitalizacion",
+    "question": "¿Qué provoca el aumento de la digitalización respecto a la ciberseguridad?",
+    "options": [
+      "Un mercado creciente de protección frente a ciberataques",
+      "La desaparición de riesgos digitales",
+      "La eliminación de datos críticos",
+      "La inutilidad de proteger redes"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_126",
+    "topic": "Digitalizacion",
+    "question": "¿Qué busca la integración IT/OT?",
+    "options": [
+      "Separar oficina y planta",
+      "Crear un flujo de datos sin interrupciones entre negocio y producción",
+      "Eliminar los sistemas de producción",
+      "Desactivar sensores industriales"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_127",
+    "topic": "Digitalizacion",
+    "question": "¿Qué datos aporta OT hacia IT?",
+    "options": [
+      "Solo campañas comerciales",
+      "Solo nóminas",
+      "Datos de sensores, PLCs y máquinas",
+      "Solo facturas"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_128",
+    "topic": "Digitalizacion",
+    "question": "¿Qué pueden enviar los sistemas IT hacia OT?",
+    "options": [
+      "Únicamente correos personales",
+      "Solo informes impresos",
+      "Datos sin relación con producción",
+      "Órdenes de producción, planes de mantenimiento y ajustes"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_129",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora aporta la integración IT/OT en mantenimiento?",
+    "options": [
+      "Programar intervenciones antes de que ocurra un fallo",
+      "Esperar siempre a la avería",
+      "Eliminar sensores",
+      "Reducir visibilidad operativa"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_130",
+    "topic": "Digitalizacion",
+    "question": "¿Qué área IT se asocia a ERP, BI y reporting?",
+    "options": [
+      "Producción de planta",
+      "Dirección y administración",
+      "Sensórica industrial",
+      "Robótica física"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_131",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sistema se asocia normalmente a ventas y marketing?",
+    "options": [
+      "PLC",
+      "SCADA",
+      "CRM",
+      "HMI"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_132",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sistemas suele gestionar el departamento de sistemas o IT?",
+    "options": [
+      "Solo robots físicos",
+      "Solo líneas de montaje",
+      "Solo sensores de vibración",
+      "Servidores, redes, firewalls y bases de datos"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_133",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sistema se relaciona con logística y cadena de suministro?",
+    "options": [
+      "WMS",
+      "Editor de texto",
+      "Sistema de papel",
+      "Máquina de escribir"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_134",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite identificar correctamente los departamentos IT?",
+    "options": [
+      "Ignorar riesgos",
+      "Aplicar estrategias digitales adecuadas",
+      "Desconectar departamentos",
+      "Eliminar flujos de información"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_135",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es IT?",
+    "options": [
+      "Tecnología dedicada a controlar procesos físicos en tiempo real",
+      "Sistema exclusivo de robots industriales",
+      "Tecnología que gestiona, procesa y distribuye información digital",
+      "Conjunto de sensores sin software"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_136",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es OT?",
+    "options": [
+      "Software para marketing digital",
+      "Sistema de nóminas",
+      "Gestión financiera",
+      "Tecnología que monitoriza y controla procesos físicos industriales"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_137",
+    "topic": "Digitalizacion",
+    "question": "¿Cuál es una prioridad típica de IT?",
+    "options": [
+      "Confidencialidad e integridad de los datos",
+      "Parar la planta industrial",
+      "Eliminar bases de datos",
+      "Reducir accesibilidad de información"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_138",
+    "topic": "Digitalizacion",
+    "question": "¿Cuál es una prioridad típica de OT?",
+    "options": [
+      "Cambiar servidores cada año",
+      "Disponibilidad y seguridad física de los procesos",
+      "Eliminar sensores",
+      "Gestionar campañas de marketing"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_139",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sistemas son típicos de OT?",
+    "options": [
+      "ERP y CRM",
+      "Correo electrónico y BI",
+      "SCADA, HMI, PLCs, sensores y robots",
+      "Software de nóminas"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_140",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sistemas son típicos de IT?",
+    "options": [
+      "Robots colaborativos únicamente",
+      "PLCs industriales",
+      "Sensores físicos",
+      "ERP, CRM, servidores de correo y bases de datos"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_141",
+    "topic": "Digitalizacion",
+    "question": "¿Cómo suele ser el ciclo de vida de IT?",
+    "options": [
+      "Corto, con renovaciones de 3 a 5 años",
+      "Siempre de 30 años",
+      "Sin actualizaciones",
+      "Más largo que OT siempre"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_142",
+    "topic": "Digitalizacion",
+    "question": "¿Cómo suele ser el ciclo de vida de OT?",
+    "options": [
+      "Muy corto y cambiante",
+      "Largo, de 10 a 20 años o más",
+      "Siempre inferior a un año",
+      "Igual que el software de oficina"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_143",
+    "topic": "Digitalizacion",
+    "question": "¿Por qué OT tiene baja tolerancia a fallos?",
+    "options": [
+      "Porque solo gestiona datos sin importancia",
+      "Porque no afecta a la producción",
+      "Porque un fallo puede causar paradas, daños físicos o riesgos de seguridad",
+      "Porque se reinicia con facilidad sin consecuencias"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_144",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa IT en la analogía del cuerpo humano?",
+    "options": [
+      "Los músculos",
+      "El sistema nervioso periférico",
+      "Las manos",
+      "El cerebro"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_145",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa OT en la analogía del cuerpo humano?",
+    "options": [
+      "El sistema nervioso periférico y los músculos",
+      "La memoria documental",
+      "El archivo financiero",
+      "El departamento legal"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_146",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite la visibilidad total en la integración IT/OT?",
+    "options": [
+      "Ocultar indicadores operativos",
+      "Ver el estado completo de la operación en paneles unificados",
+      "Eliminar cuadros de mando",
+      "Aislar producción de dirección"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_147",
+    "topic": "Digitalizacion",
+    "question": "¿Qué reto aparece al conectar IT y OT?",
+    "options": [
+      "La reducción total de la superficie de ataque",
+      "La eliminación de riesgos",
+      "La necesidad de ciberseguridad convergente",
+      "La desaparición de protocolos"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_148",
+    "topic": "Digitalizacion",
+    "question": "¿Qué reto cultural aparece en la convergencia IT/OT?",
+    "options": [
+      "Eliminar toda comunicación",
+      "Evitar formación",
+      "Mantener silos técnicos",
+      "Romper barreras entre departamentos técnicos y operativos"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "Digitalizacion_149",
+    "topic": "Digitalizacion",
+    "question": "¿Qué implica compatibilidad tecnológica en IT/OT?",
+    "options": [
+      "Integrar sistemas con protocolos y ciclos de vida distintos",
+      "Usar solo tecnologías antiguas",
+      "Desconectar sensores",
+      "Eliminar ERP"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_150",
+    "topic": "Digitalizacion",
+    "question": "¿Qué diferencia hay entre digitalizar procesos y lograr transformación digital real?",
+    "options": [
+      "No hay ninguna diferencia",
+      "La transformación digital entrega valor tangible en eficiencia, calidad e innovación",
+      "Digitalizar siempre equivale a comprar más ordenadores",
+      "Transformar significa volver al papel"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_151",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa un KPI en un proyecto de digitalización?",
+    "options": [
+      "Un tipo de firewall industrial",
+      "Un indicador clave para medir rendimiento y objetivos",
+      "Un protocolo de comunicación OT",
+      "Un sistema de almacenamiento cloud"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_152",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja aporta la automatización de procesos empresariales?",
+    "options": [
+      "Reducir tareas repetitivas y errores humanos",
+      "Eliminar toda supervisión",
+      "Impedir la integración de sistemas",
+      "Aumentar el trabajo manual"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_153",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa escalabilidad en entornos digitales?",
+    "options": [
+      "Reducir capacidad del sistema",
+      "Capacidad de crecer sin perder rendimiento",
+      "Eliminar almacenamiento",
+      "Usar menos usuarios"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_154",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja principal ofrece SaaS?",
+    "options": [
+      "Uso de software accesible como servicio sin infraestructura propia compleja",
+      "Obligación de instalar localmente",
+      "Exclusividad de uso sin Internet",
+      "Uso solo en entornos industriales"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_155",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa PaaS?",
+    "options": [
+      "Platform as a Service",
+      "Process as a Security",
+      "Protocol and Storage System",
+      "Platform access server"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_156",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa IaaS?",
+    "options": [
+      "Infrastructure as a Service",
+      "Internet access and storage",
+      "Integrated analysis software",
+      "Internal automation server"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_157",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sistema integra procesos empresariales como compras, finanzas o inventario?",
+    "options": [
+      "CRM",
+      "ERP",
+      "SCADA",
+      "PLC"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "Digitalizacion_158",
+    "topic": "Digitalizacion",
+    "question": "¿Qué sistema se centra en la relación con clientes?",
+    "options": [
+      "ERP",
+      "WMS",
+      "CRM",
+      "MES"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "Digitalizacion_159",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa MES en industria?",
+    "options": [
+      "Manufacturing Execution System",
+      "Management Electronic Security",
+      "Machine Energy Software",
+      "Mobile Enterprise Service"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_160",
+    "topic": "Digitalizacion",
+    "question": "¿Qué función tiene un MES?",
+    "options": [
+      "Gestionar ejecución y control de producción",
+      "Enviar emails corporativos",
+      "Gestionar nóminas exclusivamente",
+      "Diseñar páginas web"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_161",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa SCADA?",
+    "options": [
+      "Supervisory Control And Data Acquisition",
+      "Secure Cloud Access Digital Administration",
+      "Storage Control and Digital Access",
+      "System Configuration and Data Analysis"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_162",
+    "topic": "Digitalizacion",
+    "question": "¿Qué hace un sistema SCADA?",
+    "options": [
+      "Supervisa y controla procesos industriales",
+      "Gestiona redes sociales",
+      "Diseña campañas de marketing",
+      "Administra backups cloud"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_163",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa PLC?",
+    "options": [
+      "Programmable Logic Controller",
+      "Private Local Cloud",
+      "Process Level Communication",
+      "Platform Linked Control"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_164",
+    "topic": "Digitalizacion",
+    "question": "¿Qué función tiene un PLC?",
+    "options": [
+      "Controlar procesos industriales automatizados",
+      "Enviar newsletters",
+      "Gestionar clientes comerciales",
+      "Almacenar archivos ofimáticos"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_165",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa HMI?",
+    "options": [
+      "Human Machine Interface",
+      "Hardware Monitoring Integration",
+      "Host Machine Internet",
+      "Hybrid Management Interface"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_166",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite una HMI?",
+    "options": [
+      "Interacción entre operario y máquina",
+      "Solo control financiero",
+      "Eliminar sensores",
+      "Sustituir ERP"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_167",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa WMS?",
+    "options": [
+      "Warehouse Management System",
+      "Web Monitoring Security",
+      "Wireless Manufacturing Service",
+      "Workflow Main Server"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_168",
+    "topic": "Digitalizacion",
+    "question": "¿Qué gestiona un WMS?",
+    "options": [
+      "Almacenes y logística interna",
+      "Solo nóminas",
+      "Redes sociales",
+      "Procesos de RRHH"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_169",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora aporta la automatización documental?",
+    "options": [
+      "Rapidez y reducción de errores administrativos",
+      "Mayor uso de papel",
+      "Duplicación manual",
+      "Menor trazabilidad"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_170",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite un dashboard empresarial?",
+    "options": [
+      "Visualizar indicadores clave en tiempo real",
+      "Programar robots industriales",
+      "Eliminar datos históricos",
+      "Desactivar sensores"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_171",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa trazabilidad digital?",
+    "options": [
+      "Seguimiento completo de procesos o productos",
+      "Pérdida de origen de datos",
+      "Solo backups",
+      "Uso exclusivo de papel"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_172",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es interoperabilidad?",
+    "options": [
+      "Capacidad de sistemas distintos para comunicarse e intercambiar datos",
+      "Uso exclusivo de una sola plataforma",
+      "Eliminación de integración",
+      "Aislamiento de departamentos"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_173",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa resiliencia digital?",
+    "options": [
+      "Capacidad de recuperarse ante incidentes tecnológicos",
+      "Reducir disponibilidad",
+      "Eliminar redundancia",
+      "Aumentar errores"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_174",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es vendor lock-in?",
+    "options": [
+      "Dependencia excesiva de un proveedor tecnológico",
+      "Apertura total entre plataformas",
+      "Sistema de cifrado",
+      "Protocolo industrial"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_175",
+    "topic": "Digitalizacion",
+    "question": "¿Qué riesgo implica vendor lock-in?",
+    "options": [
+      "Dificultad para migrar o cambiar proveedor",
+      "Mayor flexibilidad",
+      "Reducción de costes garantizada",
+      "Mayor independencia"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_176",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es un roadmap tecnológico?",
+    "options": [
+      "Plan estratégico de evolución tecnológica",
+      "Mapa físico de oficinas",
+      "Listado de empleados",
+      "Inventario en papel"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_177",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite el análisis predictivo?",
+    "options": [
+      "Anticipar comportamientos o eventos futuros usando datos",
+      "Solo mostrar histórico",
+      "Eliminar IA",
+      "Desactivar automatización"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_178",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es analítica descriptiva?",
+    "options": [
+      "Analizar qué ha ocurrido",
+      "Predecir automáticamente el futuro",
+      "Controlar sensores físicos",
+      "Gestionar usuarios"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_179",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es analítica predictiva?",
+    "options": [
+      "Estimar qué podría ocurrir",
+      "Solo describir pasado",
+      "Eliminar incertidumbre absoluta",
+      "Diseñar redes"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_180",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es analítica prescriptiva?",
+    "options": [
+      "Recomendar acciones óptimas",
+      "Guardar copias",
+      "Solo visualizar históricos",
+      "Cambiar hardware"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_181",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja aporta automatizar reporting?",
+    "options": [
+      "Disponibilidad rápida de información actualizada",
+      "Mayor retraso en decisiones",
+      "Más errores manuales",
+      "Duplicación documental"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_182",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es hiperautomatización?",
+    "options": [
+      "Combinación avanzada de automatización, IA y analítica",
+      "Automatización básica manual",
+      "Desactivar procesos digitales",
+      "Uso exclusivo de robots"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_183",
+    "topic": "Digitalizacion",
+    "question": "¿Qué papel juega la calidad del dato?",
+    "options": [
+      "Es crítica para obtener decisiones fiables",
+      "Es irrelevante",
+      "Solo importa el volumen",
+      "Solo afecta al diseño gráfico"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_184",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es gobernanza del dato?",
+    "options": [
+      "Gestión de normas, calidad y responsabilidad sobre datos",
+      "Borrado masivo",
+      "Reducción de almacenamiento",
+      "Control exclusivo financiero"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_185",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite un modelo data-driven?",
+    "options": [
+      "Tomar decisiones basadas en datos",
+      "Decidir solo por intuición",
+      "Eliminar BI",
+      "Reducir digitalización"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_186",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es una API?",
+    "options": [
+      "Interfaz para comunicar aplicaciones",
+      "Sistema operativo industrial",
+      "Firewall físico",
+      "Backup incremental"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_187",
+    "topic": "Digitalizacion",
+    "question": "¿Qué facilita una API en digitalización?",
+    "options": [
+      "Integración entre sistemas",
+      "Eliminar conectividad",
+      "Reducir interoperabilidad",
+      "Aislar departamentos"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_188",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es transformación cultural digital?",
+    "options": [
+      "Cambio en mentalidad, procesos y forma de trabajar",
+      "Solo compra tecnológica",
+      "Solo renovar ordenadores",
+      "Digitalizar papel"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_189",
+    "topic": "Digitalizacion",
+    "question": "¿Qué hace falta además de tecnología para transformar?",
+    "options": [
+      "Liderazgo, formación y gestión del cambio",
+      "Solo presupuesto",
+      "Solo sensores",
+      "Solo ERP"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_190",
+    "topic": "Digitalizacion",
+    "question": "¿Qué riesgo existe sin estrategia digital?",
+    "options": [
+      "Inversiones inconexas sin valor real",
+      "Automatización perfecta",
+      "Integración automática",
+      "Reducción de riesgos"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_191",
+    "topic": "Digitalizacion",
+    "question": "¿Qué es benchmarking digital?",
+    "options": [
+      "Comparar prácticas y rendimiento con referentes",
+      "Eliminar competencia",
+      "Solo copiar software",
+      "Aislar procesos"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_192",
+    "topic": "Digitalizacion",
+    "question": "¿Qué aporta agilidad empresarial?",
+    "options": [
+      "Adaptación rápida a cambios",
+      "Mayor lentitud",
+      "Menor flexibilidad",
+      "Bloqueo operativo"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_193",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa omnicanalidad?",
+    "options": [
+      "Experiencia integrada entre distintos canales",
+      "Uso de un único canal",
+      "Eliminar atención al cliente",
+      "Desactivar CRM"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_194",
+    "topic": "Digitalizacion",
+    "question": "¿Qué mejora la omnicanalidad?",
+    "options": [
+      "Experiencia del cliente",
+      "Reducción de comunicación",
+      "Aislamiento comercial",
+      "Menor trazabilidad"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_195",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa innovación incremental?",
+    "options": [
+      "Mejoras progresivas sobre procesos existentes",
+      "Cambio destructivo inmediato",
+      "Eliminar procesos",
+      "Volver a sistemas analógicos"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_196",
+    "topic": "Digitalizacion",
+    "question": "¿Qué representa innovación disruptiva?",
+    "options": [
+      "Cambio que transforma radicalmente modelos existentes",
+      "Pequeño ajuste operativo",
+      "Actualización menor",
+      "Mantenimiento preventivo"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_197",
+    "topic": "Digitalizacion",
+    "question": "¿Qué ventaja tiene centralizar datos empresariales?",
+    "options": [
+      "Mayor coherencia y mejor análisis",
+      "Más duplicidad",
+      "Menor visibilidad",
+      "Más errores manuales"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_198",
+    "topic": "Digitalizacion",
+    "question": "¿Qué significa madurez digital?",
+    "options": [
+      "Nivel de capacidad digital de una organización",
+      "Edad del software",
+      "Antigüedad de ordenadores",
+      "Tiempo de conexión a Internet"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_199",
+    "topic": "Digitalizacion",
+    "question": "¿Qué permite evaluar la madurez digital?",
+    "options": [
+      "Definir prioridades realistas de transformación",
+      "Eliminar planificación",
+      "Comprar tecnología sin análisis",
+      "Reducir formación"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "Digitalizacion_200",
+    "topic": "Digitalizacion",
+    "question": "¿Qué objetivo final tiene la digitalización aplicada a sectores productivos?",
+    "options": [
+      "Mejorar competitividad, eficiencia e innovación sostenible",
+      "Sustituir toda actividad humana",
+      "Eliminar decisiones empresariales",
+      "Reducir uso de datos"
+    ],
+    "answerIndex": 0
+  }
+]
